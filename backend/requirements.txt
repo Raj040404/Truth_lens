@@ -1,0 +1,12 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+torch>=2.0.0
+transformers>=4.30.0
+requests
+beautifulsoup4
+networkx
+scikit-learn
+numpy
+pillow>=9.5.0
+pydantic>=2.0.0
+python-multipart

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchBucket</Code><Message>The specified bucket does not exist</Message><BucketName>processed-coaid</BucketName><RequestId>4E5X2QMNB1M4PXRS</RequestId><HostId>zqmZrMuwVWiHb5XmAHxBIf+vk6qW+covBEi19B1h68HKg2WcW4HDhJ1kmKaEqijicTP7peLrnSE=</HostId></Error>
